@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Useful Notebook Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Peer-Learning Hub | Great Notebook Site for A Great Grade Score!</h1>
+    <p>Free notebook portal for highschool students, from small memo to important writes for exams! (Indonesian)</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input type="text" id="searchInput" class="search-box" placeholder="Cari topik materi atau soal (misal: Eksponen, Hukum Newton, Stoikiometri)...">
+      
+      <div class="filters" id="filterButtons">
+        <button class="filter-btn active" data-subject="All">All subjects</button>
+        <button class="filter-btn" data-subject="Math">Math</button>
+        <button class="filter-btn" data-subject="Physics">Physics</button>
+        <button class="filter-btn" data-subject="Chemistry">Chemistry</button>
+        <button class="filter-btn" data-subject="English">English</button>
+      </div>
+    </section>
+
+    <section class="grid" id="materialGrid"></section>
+  </main>
+
+  <!-- Modal Pratinjau -->
+  <div class="modal" id="previewModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="badge" id="modalSubject">Subject</span>
+          <h2 id="modalTitle">Material title</h2>
+        </div>
+        <button class="close-btn" id="closeModal" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="note-body" id="modalBody">Summary</div>
+      <a href="#" target="_blank" rel="noopener noreferrer" id="modalLink" class="drive-link">Buka File PDF / Google Drive ↗</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
