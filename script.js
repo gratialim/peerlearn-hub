@@ -1,12 +1,12 @@
-// DATABASE MATERI (Sesuaikan subject dengan data-subject di HTML: Math, Physics, Chemistry, English)
+// Database material
 const materials = [
   {
     id: 1,
     subject: "Math",
-    type: "Bank Soal + Pembahasan",
-    title: "Latihan Soal Eksponen & Logaritma (Persiapan Ujian)",
-    description: "15 soal tipe HOTS beserta langkah penyelesaian cepat dan sifat-sifat dasar logaritma.",
-    author: "Kontributor Angkatan",
+    type: "Rangkuman Materi",
+    title: "Materi Penting dalam Pelajaran MTK",
+    description: "Tips/cara + Catatan beserta trik memahami rumus-rumus MTK",
+    author: "SGH",
     content: "Ringkasan Sifat Penting:\n1. a^m × a^n = a^(m+n)\n2. ^a log(b × c) = ^a log b + ^a log c\n\nContoh Soal:\nJika 2^x = 8, maka x = 3. Gunakan sifat basis sama untuk menyederhanakan persamaan eksponen kompleks.",
     fileUrl: "https://google.com"
   },
@@ -14,19 +14,19 @@ const materials = [
     id: 2,
     subject: "Physics",
     type: "Rangkuman Materi",
-    title: "Catatan Lengkap Pengukuran & Angka Penting",
-    description: "Cara membaca jangka sorong, mikrometer sekrup, dan aturan pembulatan angka penting.",
-    author: "Kontributor Angkatan",
+    title: "Catatan Lengkap Pengukuran & Angka Penting dalam Pelajaran Fisika",
+    description: "Tips/cara + Catatan penting saat menghadapi soal cerita yang panjang",
+    author: "SGH",
     content: "Aturan Angka Penting:\n- Semua angka bukan nol adalah angka penting.\n- Angka nol di antara angka bukan nol adalah angka penting (contoh: 205 memiliki 3 AP).\n- Pada perkalian/pembagian, hasil mengikuti jumlah AP paling sedikit.",
     fileUrl: "https://google.com"
   },
   {
     id: 3,
     subject: "Chemistry",
-    type: "Bank Soal",
-    title: "Struktur Atom & Konfigurasi Elektron (Bohr & Mekanika Kuantum)",
-    description: "Kumpulan soal penentuan bilangan kuantum, golongan, dan periode unsur.",
-    author: "Kontributor Angkatan",
+    type: "Rangkuman Materi",
+    title: "Keseluruhan Pelajaran Kimia",
+    description: "Kumpulan Catatan, Solusi Pemahaman & Penggunaan Rumus dalam Pelajaran Fisika",
+    author: "SGH",
     content: "Urutan Pengisian Subkulit (Aufbau):\n1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ ...\n\nTips: Pastikan menghitung elektron valensi dari kulit terluar (n terbesar) untuk menentukan periode.",
     fileUrl: "https://google.com"
   },
@@ -34,9 +34,9 @@ const materials = [
     id: 4,
     subject: "English",
     type: "Catatan Grammar",
-    title: "Tenses & Structure Cheat Sheet untuk Teks Deskriptif & Narasi",
-    description: "Pola kalimat yang paling sering keluar di ulangan harian dan tips menulis paragraf rapi.",
-    author: "Kontributor Angkatan",
+    title: "Tenses & Structure Cheat Sheet untuk Teks Deskriptif & Narasi dalam Pelajaran Bahasa Inggris",
+    description: "Pola kalimat yang paling sering keluar di ulangan harian dan cara menulis paragraf rapi.",
+    author: "SGH",
     content: "Simple Present Tense (Fakta & Kebiasaan):\nSubject + V1 (s/es)\n\nSimple Past Tense (Kejadian Lampau):\nSubject + V2\n\nGunakan transition words seperti 'Furthermore', 'However', dan 'Consequently' untuk meningkatkan nilai esai.",
     fileUrl: "https://google.com"
   }
